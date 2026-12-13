@@ -1,0 +1,51 @@
+.profile-view-page {
+  padding: 28px 0 24px;
+}
+
+.profile-view-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.profile-view-header h1 {
+  margin: 0 0 4px;
+  font-size: 1.6rem;
+  color: var(--text-primary);
+}
+
+.profile-view-header p {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+}
+
+.profile-view-progress {
+  margin-bottom: 20px;
+}
+
+.profile-error-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 12px;
+}
+
+@media (max-width: 640px) {
+  .profile-view-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

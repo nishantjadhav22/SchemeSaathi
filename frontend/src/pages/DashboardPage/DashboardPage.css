@@ -1,0 +1,143 @@
+.dashboard-page {
+  padding: 28px 0 20px;
+}
+
+.dashboard-welcome-card {
+  padding: 26px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #ffffff 0%, #eff6ff 100%);
+}
+
+.welcome-pill {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--primary-blue);
+  background-color: #ffffff;
+  border: 1px solid var(--primary-blue-border);
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  margin-bottom: 8px;
+}
+
+.welcome-content h1 {
+  margin: 0 0 6px;
+  font-size: 1.625rem;
+  color: var(--text-primary);
+}
+
+.welcome-content p {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  max-width: 560px;
+}
+
+.welcome-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.dashboard-section {
+  margin-bottom: 22px;
+}
+
+.dashboard-module-note {
+  margin-bottom: 22px;
+}
+
+.dashboard-error-body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+}
+
+.btn-link-retry {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: none;
+  border: 1px solid currentColor;
+  border-radius: var(--radius-sm);
+  padding: 4px 10px;
+  color: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.section-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.section-heading-row h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+}
+
+.btn-sm {
+  padding: 7px 14px;
+  font-size: 0.84rem;
+}
+
+.empty-profile-card {
+  padding: 40px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.empty-profile-icon {
+  color: var(--primary-blue);
+}
+
+.empty-profile-card h3 {
+  margin: 4px 0 0;
+  font-size: 1.15rem;
+  color: var(--text-primary);
+}
+
+.empty-profile-card p {
+  margin: 0 0 8px;
+  max-width: 480px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+  .dashboard-welcome-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .welcome-actions {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard-welcome-card {
+    padding: 20px 18px;
+  }
+
+  .section-heading-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
