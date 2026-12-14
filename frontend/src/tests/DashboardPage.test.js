@@ -50,7 +50,7 @@ describe('DashboardPage Component', () => {
     expect(await screen.findByText(/Welcome, Rohan Joshi/i)).toBeInTheDocument();
     expect(screen.getByText(/44% Complete/i)).toBeInTheDocument();
     expect(screen.getByText(/Missing Required Fields:/i)).toBeInTheDocument();
-    expect(screen.getByText(/Occupation/i)).toBeInTheDocument();
+    expect(screen.getByText(/^Occupation$/i)).toBeInTheDocument();
 
     fireEvent.click(screen.getByRole('button', { name: /Logout/i }));
 

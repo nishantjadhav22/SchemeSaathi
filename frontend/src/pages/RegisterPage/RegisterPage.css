@@ -1,5 +1,5 @@
 .auth-page {
-  padding: 40px 0 24px;
+  padding: 44px 0 28px;
 }
 
 .auth-container {
@@ -9,36 +9,37 @@
 
 .auth-card {
   width: 100%;
-  max-width: 560px;
-  padding: 32px;
+  max-width: 580px;
+  padding: 34px 36px;
 }
 
 .auth-header {
   text-align: center;
-  margin-bottom: 24px;
+  margin-bottom: 26px;
 }
 
 .auth-icon-circle {
   width: 48px;
   height: 48px;
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-md);
   background-color: var(--primary-blue-light);
+  border: 1px solid var(--primary-blue-border);
   color: var(--primary-blue);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 12px;
+  margin-bottom: 14px;
 }
 
 .auth-header h1 {
   margin: 0 0 6px;
   font-size: 1.5rem;
-  color: var(--text-primary);
+  font-weight: 800;
 }
 
 .auth-header p {
   margin: 0;
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   color: var(--text-secondary);
 }
 
@@ -55,7 +56,7 @@
 }
 
 .password-input {
-  padding-right: 42px;
+  padding-right: 44px;
 }
 
 .password-toggle-btn {
@@ -63,22 +64,25 @@
   right: 10px;
   background: none;
   border: none;
-  padding: 4px;
+  padding: 5px;
   color: var(--text-muted);
   cursor: pointer;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
 }
 
 .password-toggle-btn:hover {
   color: var(--text-primary);
+  background-color: var(--bg-secondary);
 }
 
 .password-rules {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 12px;
-  margin-top: 6px;
+  gap: 8px 14px;
+  margin-top: 8px;
   font-size: 0.78rem;
 }
 
@@ -115,11 +119,12 @@
   width: 16px;
   height: 16px;
   accent-color: var(--primary-blue);
+  flex-shrink: 0;
 }
 
 .auth-submit-btn {
   width: 100%;
-  padding: 12px;
+  min-height: 46px;
   margin-top: 6px;
 }
 
@@ -127,26 +132,33 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 6px;
+  gap: 7px;
   margin-top: 16px;
-  font-size: 0.8rem;
+  font-size: 0.8125rem;
   color: var(--text-muted);
 }
 
 .auth-privacy-note svg {
   color: var(--primary-blue);
+  flex-shrink: 0;
 }
 
 .auth-footer-text {
   text-align: center;
   margin: 16px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--divider-color);
   font-size: 0.9rem;
   color: var(--text-secondary);
 }
 
 @media (max-width: 640px) {
+  .auth-page {
+    padding: 28px 0 16px;
+  }
+
   .auth-card {
-    padding: 22px 18px;
+    padding: 24px 18px;
   }
 
   .register-two-col {

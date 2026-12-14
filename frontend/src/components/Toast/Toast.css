@@ -1,6 +1,6 @@
 .toast-wrapper {
   position: fixed;
-  top: 76px;
+  top: 82px;
   right: 20px;
   z-index: 1000;
   display: flex;
@@ -16,16 +16,16 @@
   gap: 10px;
   padding: 12px 14px;
   border-radius: var(--radius-md);
-  background-color: #ffffff;
+  background-color: var(--bg-card);
   border: 1px solid var(--border-color);
   box-shadow: var(--shadow-lg);
   font-size: 0.875rem;
   font-weight: 500;
+  color: var(--text-primary);
 }
 
 .toast-success {
   border-left: 4px solid var(--success-color);
-  color: var(--text-primary);
 }
 
 .toast-success .toast-icon {
@@ -34,7 +34,6 @@
 
 .toast-error {
   border-left: 4px solid var(--danger-color);
-  color: var(--text-primary);
 }
 
 .toast-error .toast-icon {
@@ -43,7 +42,6 @@
 
 .toast-warning {
   border-left: 4px solid var(--warning-color);
-  color: var(--text-primary);
 }
 
 .toast-warning .toast-icon {
@@ -52,7 +50,6 @@
 
 .toast-info {
   border-left: 4px solid var(--primary-blue);
-  color: var(--text-primary);
 }
 
 .toast-info .toast-icon {
@@ -61,12 +58,12 @@
 
 .toast-icon {
   flex-shrink: 0;
-  margin-top: 1px;
+  margin-top: 2px;
 }
 
 .toast-message {
   flex: 1;
-  line-height: 1.4;
+  line-height: 1.45;
 }
 
 .toast-close {

@@ -1,5 +1,5 @@
 .profile-view-page {
-  padding: 28px 0 24px;
+  padding: 32px 0 24px;
 }
 
 .profile-view-header {
@@ -7,27 +7,18 @@
   align-items: flex-end;
   justify-content: space-between;
   gap: 16px;
-  margin-bottom: 22px;
-}
-
-.back-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.875rem;
-  font-weight: 600;
-  margin-bottom: 8px;
+  margin-bottom: 24px;
 }
 
 .profile-view-header h1 {
   margin: 0 0 4px;
-  font-size: 1.6rem;
-  color: var(--text-primary);
+  font-size: 1.65rem;
+  font-weight: 800;
 }
 
 .profile-view-header p {
   margin: 0;
-  font-size: 0.9375rem;
+  font-size: 0.94rem;
   color: var(--text-secondary);
 }
 

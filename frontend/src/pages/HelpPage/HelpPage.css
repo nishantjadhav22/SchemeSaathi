@@ -1,0 +1,119 @@
+.help-page {
+  padding: 32px 0 24px;
+}
+
+.help-container {
+  max-width: 880px;
+}
+
+.help-header {
+  margin-bottom: 28px;
+}
+
+.help-title-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.help-icon {
+  color: var(--primary-blue);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.help-title-row h1 {
+  margin: 0 0 4px;
+  font-size: 1.65rem;
+}
+
+.help-title-row p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.help-section {
+  margin-bottom: 28px;
+}
+
+.help-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 14px;
+  font-size: 1.15rem;
+}
+
+.help-section-heading svg {
+  color: var(--primary-blue);
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faq-card {
+  padding: 18px 22px;
+}
+
+.faq-card h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+}
+
+.faq-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.help-contact-card {
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.help-contact-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: 520px;
+}
+
+.help-contact-info h2 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+}
+
+.help-contact-info p {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.help-contact-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.support-email-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 12px;
+  background-color: var(--bg-page);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}

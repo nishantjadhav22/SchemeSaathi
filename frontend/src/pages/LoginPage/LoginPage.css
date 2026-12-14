@@ -1,5 +1,5 @@
 .login-page {
-  padding: 48px 0 28px;
+  padding: 52px 0 32px;
 }
 
 .login-container {
@@ -10,7 +10,7 @@
 .login-card {
   width: 100%;
   max-width: 460px;
-  padding: 32px;
+  padding: 34px 36px;
 }
 
 .login-header {
@@ -21,24 +21,25 @@
 .login-icon-circle {
   width: 48px;
   height: 48px;
-  border-radius: var(--radius-full);
+  border-radius: var(--radius-md);
   background-color: var(--primary-blue-light);
+  border: 1px solid var(--primary-blue-border);
   color: var(--primary-blue);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 12px;
+  margin-bottom: 14px;
 }
 
 .login-header h1 {
   margin: 0 0 6px;
   font-size: 1.5rem;
-  color: var(--text-primary);
+  font-weight: 800;
 }
 
 .login-header p {
   margin: 0;
-  font-size: 0.9rem;
+  font-size: 0.92rem;
   color: var(--text-secondary);
 }
 
@@ -49,7 +50,7 @@
 }
 
 .login-password-input {
-  padding-right: 42px;
+  padding-right: 44px;
 }
 
 .login-password-toggle {
@@ -57,22 +58,25 @@
   right: 10px;
   background: none;
   border: none;
-  padding: 4px;
+  padding: 5px;
   color: var(--text-muted);
   cursor: pointer;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
 }
 
 .login-password-toggle:hover {
   color: var(--text-primary);
+  background-color: var(--bg-secondary);
 }
 
 .login-options-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 18px;
+  margin-bottom: 20px;
 }
 
 .remember-label {
@@ -92,18 +96,24 @@
 
 .login-submit-btn {
   width: 100%;
-  padding: 12px;
+  min-height: 46px;
 }
 
 .login-footer-text {
   text-align: center;
   margin: 20px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--divider-color);
   font-size: 0.9rem;
   color: var(--text-secondary);
 }
 
 @media (max-width: 640px) {
+  .login-page {
+    padding: 32px 0 20px;
+  }
+
   .login-card {
-    padding: 22px 18px;
+    padding: 24px 18px;
   }
 }

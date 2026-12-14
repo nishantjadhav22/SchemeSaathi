@@ -50,7 +50,7 @@ describe('RegisterPage Component', () => {
     fireEvent.change(screen.getByLabelText(/^Password/i), {
       target: { value: 'Password@123' },
     });
-    fireEvent.change(screen.getByLabelText(/Confirm Password/i), {
+    fireEvent.change(screen.getByLabelText(/^Confirm Password/i), {
       target: { value: 'Mismatch@123' },
     });
 
@@ -80,7 +80,7 @@ describe('RegisterPage Component', () => {
       target: { value: '9876543210' },
     });
     fireEvent.change(passwordInput, { target: { value: 'Password@123' } });
-    fireEvent.change(screen.getByLabelText(/Confirm Password/i), {
+    fireEvent.change(screen.getByLabelText(/^Confirm Password/i), {
       target: { value: 'Password@123' },
     });
     fireEvent.click(screen.getByRole('checkbox'));

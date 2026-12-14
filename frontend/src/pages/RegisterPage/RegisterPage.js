@@ -247,8 +247,9 @@ const RegisterPage = () => {
                   onChange={handleChange}
                 />
                 <span>
-                  I accept the <strong>Terms of Service</strong> and <strong>Privacy Policy</strong>{' '}
-                  of SchemeSaathi. <span className="required-star">*</span>
+                  I accept the <Link to="/terms">Terms of Service</Link> and{' '}
+                  <Link to="/privacy-policy">Privacy Policy</Link> of SchemeSaathi.{' '}
+                  <span className="required-star">*</span>
                 </span>
               </label>
               {errors.acceptedTerms && <p className="field-error">{errors.acceptedTerms}</p>}

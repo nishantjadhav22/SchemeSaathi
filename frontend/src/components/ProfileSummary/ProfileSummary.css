@@ -15,10 +15,10 @@
 .summary-section-header {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 9px;
   padding-bottom: 12px;
-  margin-bottom: 12px;
-  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 6px;
+  border-bottom: 1px solid var(--divider-color);
 }
 
 .summary-section-header h3 {
@@ -30,26 +30,32 @@
 
 .summary-icon {
   color: var(--primary-blue);
+  flex-shrink: 0;
 }
 
 .summary-rows {
   display: flex;
   flex-direction: column;
-  gap: 10px;
 }
 
 .summary-rows-two-col {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px 24px;
+  gap: 0 28px;
 }
 
 .summary-row {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  gap: 12px;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--bg-secondary);
   font-size: 0.875rem;
+}
+
+.summary-row:last-child {
+  border-bottom: none;
 }
 
 .summary-label {
